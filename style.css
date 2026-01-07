@@ -1,0 +1,137 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #d32f2f;
+    color: white;
+}
+
+#cart-icon {
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: yellow;
+    color: black;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+#hero {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffecb3;
+}
+
+#menu .category {
+    margin-bottom: 20px;
+}
+
+.item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    background: white;
+}
+
+.price {
+    font-weight: bold;
+    color: #388e3c;
+}
+
+.add-to-cart {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.add-to-cart:hover {
+    background: #1565c0;
+}
+
+#cart-section {
+    padding: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.cart-item button {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+}
+
+.quantity button {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 4px;
+}
+
+#checkout-btn, #order-whatsapp-btn, #confirm-btn, #back-to-menu {
+    background: #388e3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 10px 0;
+    border-radius: 4px;
+}
+
+#contact {
+    padding: 20px;
+    background: #f0f0f0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: #666;
+}
+
+@media (min-width: 600px) {
+    #menu .category {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .item {
+        width: 30%;
+        margin: 10px;
+    }
+}

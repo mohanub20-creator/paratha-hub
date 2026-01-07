@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paratha Paradise - Fresh Vegetarian Parathas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Paratha Paradise</h1>
+        <div id="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+    <section id="hero">
+        <h2>Welcome to Paratha Paradise</h2>
+        <p>100% Pure Vegetarian | Fresh & Hot Parathas Delivered</p>
+        <p>Craving Hot Parathas? Made fresh with love • Pure Veg • Fast Delivery in 30 mins</p>
+    </section>
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="category">
+            <h3>Plain Paratha</h3>
+            <div class="item">
+                <h4>Plain Paratha</h4>
+                <p>Simple butter paratha</p>
+                <p class="price">₹49</p>
+                <button class="add-to-cart" data-id="1" data-name="Plain Paratha" data-price="49">Add to Cart</button>
+            </div>
+        </div>
+        <div class="category">
+            <h3>Stuffed Parathas</h3>
+            <div class="item">
+                <h4>Aloo Paratha</h4>
+                <p>Spiced potato stuffed paratha</p>
+                <p class="price">₹79</p>
+                <button class="add-to-cart" data-id="2" data-name="Aloo Paratha" data-price="79">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Gobi Paratha</h4>
+                <p>Cauliflower stuffed paratha</p>
+                <p class="price">₹89</p>
+                <button class="add-to-cart" data-id="3" data-name="Gobi Paratha" data-price="89">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Paneer Paratha</h4>
+                <p>Cottage cheese stuffed paratha</p>
+                <p class="price">₹99</p>
+                <button class="add-to-cart" data-id="4" data-name="Paneer Paratha" data-price="99">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Onion Paratha</h4>
+                <p>Finely chopped onion stuffed</p>
+                <p class="price">₹79</p>
+                <button class="add-to-cart" data-id="5" data-name="Onion Paratha" data-price="79">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Mix Veg Paratha</h4>
+                <p>Mixed vegetables stuffed</p>
+                <p class="price">₹89</p>
+                <button class="add-to-cart" data-id="6" data-name="Mix Veg Paratha" data-price="89">Add to Cart</button>
+            </div>
+        </div>
+        <div class="category">
+            <h3>Combo Offers</h3>
+            <div class="item">
+                <h4>Aloo Paratha Combo</h4>
+                <p>2 Aloo Parathas + Curd + Butter + Pickle + Lassi</p>
+                <p class="price">₹199</p>
+                <button class="add-to-cart" data-id="7" data-name="Aloo Paratha Combo" data-price="199">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Gobi Paratha Combo</h4>
+                <p>2 Gobi Parathas + Curd + Butter + Pickle + Chaas</p>
+                <p class="price">₹219</p>
+                <button class="add-to-cart" data-id="8" data-name="Gobi Paratha Combo" data-price="219">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Paneer Paratha Combo</h4>
+                <p>2 Paneer Parathas + Curd + Butter + Pickle + Sweet Lassi</p>
+                <p class="price">₹249</p>
+                <button class="add-to-cart" data-id="9" data-name="Paneer Paratha Combo" data-price="249">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Mix Veg Combo</h4>
+                <p>1 Aloo + 1 Gobi + Curd + Butter + Pickle + Drink</p>
+                <p class="price">₹229</p>
+                <button class="add-to-cart" data-id="10" data-name="Mix Veg Combo" data-price="229">Add to Cart</button>
+            </div>
+        </div>
+        <div class="category">
+            <h3>Family Packs</h3>
+            <div class="item">
+                <h4>Family Aloo Pack</h4>
+                <p>4 Aloo Parathas + Large Curd + Butter + Pickle + 2 Lassis</p>
+                <p class="price">₹399</p>
+                <button class="add-to-cart" data-id="11" data-name="Family Aloo Pack" data-price="399">Add to Cart</button>
+            </div>
+            <div class="item">
+                <h4>Family Mix Pack</h4>
+                <p>2 Aloo + 2 Paneer + Large Curd + Butter + Pickle + 2 Drinks</p>
+                <p class="price">₹449</p>
+                <button class="add-to-cart" data-id="12" data-name="Family Mix Pack" data-price="449">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <section id="cart-section">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <p>Total: ₹<span id="total-price">0</span></p>
+        <button id="checkout-btn">Proceed to Checkout</button>
+    </section>
+    <section id="checkout-section" style="display: none;">
+        <h2>Checkout</h2>
+        <div id="checkout-summary"></div>
+        <p>Total: ₹<span id="checkout-total">0</span></p>
+        <p>Payment Options:</p>
+        <p>UPI ID: parathaparadise@upi</p>
+        <p>Open your UPI app and pay the total amount to the above ID.</p>
+        <button id="order-whatsapp-btn">Send Order via WhatsApp</button>
+        <p>Click the button above to send your order details via WhatsApp after payment.</p>
+        <button id="confirm-btn">Confirm Order</button>
+    </section>
+    <section id="confirmation-section" style="display: none;">
+        <h2>Order Confirmed!</h2>
+        <p>Thank you for your order. We will prepare it fresh and deliver soon.</p>
+        <button id="back-to-menu">Back to Menu</button>
+    </section>
+    <section id="contact">
+        <h2>Contact & Delivery</h2>
+        <p>📍 Delivery Area: Serving entire Mumbai (All Pin Codes)</p>
+        <p>📞 Contact Us: Phone/WhatsApp: +91 98765 43210</p>
+        <p>🕙 Timings: Breakfast 8 AM - 12 PM | Dinner 7 PM - 11 PM | Open Daily</p>
+        <p>💳 Payment: UPI, Cash on Delivery</p>
+    </section>
+    <footer>
+        <p>&copy; 2026 Paratha Paradise. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
